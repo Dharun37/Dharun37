@@ -1,5 +1,5 @@
 
-<h2 align="center">👾 Pacman Contribution Graph</h2>
+
 
 <picture>
   <source
